@@ -1,0 +1,29 @@
+Required Image Files for Blouse Gallery
+========================================
+
+Add these image files to the public folder:
+
+1. intricate-gold-embroidered-bridal-blouse-with-deta.jpg
+   Category: Bridal Work
+
+2. floral-hand-embroidered-blouse-with-colorful-threa.jpg
+   Category: Embroidery
+
+3. elegant-blouse-with-elaborate-back-design-and-open.jpg
+   Category: Fancy Back Design
+
+4. simple-comfortable-everyday-blouse-minimalist-styl.jpg
+   Category: Daily Wear
+
+5. traditional-silk-embroidered-blouse-with-delicate-.jpg
+   Category: Embroidery
+
+6. luxurious-blouse-with-beaded-and-sequin-embellishm.jpg
+   Category: Fancy Work
+
+IMPORTANT: 
+- Place these files directly in the 'public' folder
+- Use the exact filenames as shown above
+- Images should be in JPG/JPEG format
+- Recommended aspect ratio: 3:4 (portrait)
+

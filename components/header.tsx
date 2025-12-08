@@ -16,7 +16,7 @@ export default function Header() {
 
         {/* Desktop Call Button */}
         <button
-          onClick={() => (window.location.href = "tel:+1234567890")}
+          onClick={() => (window.location.href = "tel:+919714015162")}
           className="hidden md:flex items-center gap-2 bg-primary text-primary-foreground px-4 py-2 rounded-full hover:bg-primary/90 transition-colors"
         >
           <Phone className="w-4 h-4" />
